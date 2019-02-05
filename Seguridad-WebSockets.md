@@ -22,3 +22,5 @@ Esto permite al atacante obtener las cookies o autentificación HTTP enviadas de
 * Estas protecciones simples pero eficaces deben utilizarse tan pronto como se utilicen WebSockets dentro de una aplicación web.
 * Si puede deje de integrar la autenticación en el protocolo WebSocket.
 
+Para conocer más acerca de las vulnerabilidades de los WebSockets visitar este enlace: https://thehackerway.com/2014/11/11/vulnerabilidades-comunes-en-html5-conociendo-el-funcionamiento-de-los-websockets-parte-3/
+
