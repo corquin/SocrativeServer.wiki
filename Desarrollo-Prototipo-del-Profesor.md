@@ -14,3 +14,4 @@
 
 ### Interfaz de Visualizar Cuestionarios:
 
+![Visualizar](https://github.com/corquin/SocrativeServer/blob/master/imagenes/6.PNG)
